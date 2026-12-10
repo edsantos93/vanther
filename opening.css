@@ -71,3 +71,5 @@ select{background-image:url('assets/lucide/chevron-down.svg');background-size:16
 .client-logos img{width:152px;height:110px;max-width:100%;object-fit:contain;filter:none;opacity:1}
 @media(max-width:1100px){.clients{grid-template-columns:1fr;gap:24px;padding-block:39px}.clients>div>p br{display:none}.clients .eyebrow{margin-bottom:8px}.client-logos{margin:0;gap:16px}.client-mark{min-height:138px}}
 @media(max-width:600px){.clients{padding-block:33px;gap:23px}.clients .eyebrow{font-size:12px;max-width:300px}.clients>div>p:not(.eyebrow){font-size:18px;max-width:310px}.client-logos{grid-template-columns:1fr 1fr;gap:13px}.client-mark{min-height:132px;padding:14px}.client-logos img{width:132px;height:102px}}
+
+@media(min-width:1024px){.concept-copy{container-type:inline-size}.concept-copy h1{font-size:clamp(48px,9.8cqw,82px);max-width:none}.headline-mobile-break{display:none}.headline-row{display:block;white-space:nowrap}}
