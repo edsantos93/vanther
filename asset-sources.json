@@ -1,0 +1,84 @@
+[
+  {
+    "path": "assets/logo.webp",
+    "source": "https://www.vanther.com.br/imagens/logo.png",
+    "width": 269,
+    "height": 150,
+    "bytes": 7386
+  },
+  {
+    "path": "assets/extintor.webp",
+    "source": "https://www.vanther.com.br/imagens/extintor-index.png",
+    "width": 298,
+    "height": 500,
+    "bytes": 24146
+  },
+  {
+    "path": "assets/extintores.webp",
+    "source": "https://www.vanther.com.br/imagens/extintores.jpg",
+    "width": 1600,
+    "height": 831,
+    "bytes": 124028
+  },
+  {
+    "path": "assets/servicos.webp",
+    "source": "https://www.vanther.com.br/imagens/servicos.png",
+    "width": 262,
+    "height": 326,
+    "bytes": 6612
+  },
+  {
+    "path": "assets/bradesco.webp",
+    "source": "https://www.vanther.com.br/imagens/clientes/bradesco.png",
+    "width": 300,
+    "height": 300,
+    "bytes": 5066
+  },
+  {
+    "path": "assets/boticario.webp",
+    "source": "https://www.vanther.com.br/imagens/clientes/boticario.png",
+    "width": 300,
+    "height": 300,
+    "bytes": 4706
+  },
+  {
+    "path": "assets/cpad.webp",
+    "source": "https://www.vanther.com.br/imagens/clientes/cpad.png",
+    "width": 300,
+    "height": 300,
+    "bytes": 12258
+  },
+  {
+    "path": "assets/marinha.webp",
+    "source": "https://www.vanther.com.br/imagens/clientes/marinha.png",
+    "width": 300,
+    "height": 300,
+    "bytes": 21948
+  },
+  {
+    "path": "assets/office.webp",
+    "source": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
+    "width": 1200,
+    "height": 801,
+    "bytes": 81874
+  },
+  {
+    "path": "assets/building.webp",
+    "source": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=85",
+    "width": 1200,
+    "height": 800,
+    "bytes": 182138
+  },
+  {
+    "path": "assets/manrope.woff2",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/manrope/Manrope%5Bwght%5D.ttf",
+    "license": "assets/manrope-OFL.txt"
+  },
+  {
+    "path": "assets/fire-safety.webp",
+    "source": "https://images.unsplash.com/photo-1712640379137-6d2532f887a7?auto=format&fit=crop&w=1400&q=88",
+    "source_page": "https://unsplash.com/photos/a-red-fire-extinguisher-hanging-on-a-wall-GCmVg5lztwI",
+    "photographer": "Jakub Zerdzicki",
+    "usage": "Illustrative photo, not an installation by Vanther"
+  }
+]

@@ -1,0 +1,1 @@
+{"name":"vanther","version":"1.0.0","private":true,"description":"Nova proposta de homepage Vanther Sistemas Contra Incêndio","scripts":{"start":"python -m http.server 4180 --bind 127.0.0.1 --directory dist","check":"node --check dist/app.js && python tools/verify.py"}}
