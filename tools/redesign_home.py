@@ -18,7 +18,7 @@ hero=f'''<section class="concept-hero" id="inicio" aria-labelledby="hero-title">
  <div class="hero-shade" aria-hidden="true"></div>
  <div class="shell concept-inner">
   <div class="concept-copy"><p class="concept-kicker">{icon('i-compass')}Engenharia que coloca a vida em primeiro lugar</p>
-   <h1 id="hero-title">Sistemas contra<br><span class="fire-word">incêndio</span> no<br><span class="hero-city">Rio de Janeiro.</span></h1>
+   <h1 id="hero-title"><span class="headline-row">Sistemas contra<br class="headline-mobile-break"> <span class="fire-word">incêndio</span></span><span class="headline-row"> no<br class="headline-mobile-break"> <span class="hero-city">Rio de Janeiro.</span></span></h1>
    <p class="concept-lead">Grandes estruturas. Pequenos detalhes.<br><strong>O mesmo compromisso com a sua proteção.</strong></p>
    <p class="concept-description">Projetos, instalação e manutenção para cuidar de pessoas, patrimônios e da continuidade de cada rotina.</p>
    <div class="concept-actions"><a class="button button-red" href="#contato">{icon('i-chat')}Planejar a proteção do meu imóvel</a><a class="concept-link" href="#solucoes">Explorar nossas soluções</a></div>
