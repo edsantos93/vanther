@@ -1,0 +1,81 @@
+{
+  "lucide": {
+    "version": "1.89.0",
+    "source": "https://registry.npmjs.org/lucide-static/-/lucide-static-1.89.0.tgz",
+    "license": "assets/lucide/LICENSE.txt"
+  },
+  "photos": [
+    {
+      "path": "assets/architecture-2400.webp",
+      "source": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=max&w=2400&q=90",
+      "width": 2400,
+      "height": 1600,
+      "bytes": 506260,
+      "usage": "Fotografia ilustrativa; não representa obra da Vanther"
+    },
+    {
+      "path": "assets/architecture-1440.webp",
+      "source": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=max&w=1440&q=90",
+      "width": 1440,
+      "height": 960,
+      "bytes": 243358,
+      "usage": "Fotografia ilustrativa; não representa obra da Vanther"
+    },
+    {
+      "path": "assets/architecture-800.webp",
+      "source": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=max&w=800&q=90",
+      "width": 800,
+      "height": 533,
+      "bytes": 94904,
+      "usage": "Fotografia ilustrativa; não representa obra da Vanther"
+    },
+    {
+      "path": "assets/safety-detail-1800.webp",
+      "source": "https://images.unsplash.com/photo-1712640379137-6d2532f887a7?auto=format&fit=max&w=1800&q=90",
+      "width": 1800,
+      "height": 1201,
+      "bytes": 296978,
+      "usage": "Fotografia ilustrativa; não representa obra da Vanther"
+    },
+    {
+      "path": "assets/safety-detail-900.webp",
+      "source": "https://images.unsplash.com/photo-1712640379137-6d2532f887a7?auto=format&fit=max&w=900&q=90",
+      "width": 900,
+      "height": 600,
+      "bytes": 61468,
+      "usage": "Fotografia ilustrativa; não representa obra da Vanther"
+    },
+    {
+      "path": "assets/workplace-1800.webp",
+      "source": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=max&w=1800&q=90",
+      "width": 1800,
+      "height": 1202,
+      "bytes": 167846,
+      "usage": "Fotografia ilustrativa; não representa obra da Vanther"
+    },
+    {
+      "path": "assets/workplace-900.webp",
+      "source": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=max&w=900&q=90",
+      "width": 900,
+      "height": 601,
+      "bytes": 52010,
+      "usage": "Fotografia ilustrativa; não representa obra da Vanther"
+    },
+    {
+      "path": "assets/fire-cabinet-1800.webp",
+      "source": "https://images.unsplash.com/photo-1618607779902-5e491bf83477?auto=format&fit=max&w=1800&q=90",
+      "width": 1800,
+      "height": 3199,
+      "bytes": 231972,
+      "usage": "Fotografia ilustrativa; não representa obra da Vanther"
+    },
+    {
+      "path": "assets/fire-cabinet-900.webp",
+      "source": "https://images.unsplash.com/photo-1618607779902-5e491bf83477?auto=format&fit=max&w=900&q=90",
+      "width": 900,
+      "height": 1600,
+      "bytes": 61934,
+      "usage": "Fotografia ilustrativa; não representa obra da Vanther"
+    }
+  ]
+}

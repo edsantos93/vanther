@@ -24,7 +24,9 @@ Todas as páginas da proposta (apenas `index.html`) usam `noindex,nofollow,noarc
 
 ## Imagens e fontes
 
-Proveniência registrada em `asset-sources.json`. Logo, equipamentos e referências de clientes vêm do site institucional. Fotografias do Unsplash são ilustrativas, não representam obras da Vanther. Foto principal de Jakub Żerdzicki, publicada sob licença Unsplash. Manrope hospedada localmente; licença OFL em `dist/assets/manrope-OFL.txt`.
+Proveniência original registrada em `asset-sources.json`; a revisão editorial e os arquivos de maior resolução estão em `redesign-sources.json`. Logo e referências de clientes vêm do site institucional. Fotografias do Unsplash são ilustrativas, não representam obras da Vanther. A abertura usa arquitetura em grande escala e detalhe de segurança de Jakub Żerdzicki. Imagens responsivas, de até 2.400 px, hospedadas localmente. Manrope e Barlow Condensed têm licenças OFL em `dist/assets/`.
+
+Todos os ícones de interface são oficiais da biblioteca `lucide-static` 1.89.0, incluindo menu, fechamento, FAQ e seletores. SVGs originais, manifesto e licença ISC estão em `dist/assets/lucide/`. `tools/redesign_home.py` compila os símbolos usados na página; `tools/verify.py` confere a geometria contra os arquivos oficiais, as imagens responsivas, links e noindex. Não é necessário baixar a biblioteca inteira no navegador.
 
 ## GitHub Pages
 

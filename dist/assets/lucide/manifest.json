@@ -1,0 +1,27 @@
+{
+  "package": "lucide-static",
+  "version": "1.89.0",
+  "source": "https://registry.npmjs.org/lucide-static/-/lucide-static-1.89.0.tgz",
+  "icons": [
+    "shield-check",
+    "file-check",
+    "network",
+    "wrench",
+    "fire-extinguisher",
+    "messages-square",
+    "phone",
+    "check",
+    "mail",
+    "building-2",
+    "menu",
+    "x",
+    "plus",
+    "minus",
+    "chevron-down",
+    "ruler",
+    "scan-line",
+    "layers",
+    "flame",
+    "compass"
+  ]
+}

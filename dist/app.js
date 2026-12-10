@@ -32,9 +32,9 @@ form.addEventListener('submit', event => {
 });
 
 const environments = {
-  condominio: { title: 'Mais cuidado com a vida em comum.', text: 'Orientação para síndicos e administradoras sobre os sistemas das áreas comuns, os projetos e as necessidades de manutenção.', items: ['Edificações residenciais e comerciais', 'Projetos, equipamentos e acompanhamento'], label: 'Falar sobre meu condomínio', value: 'Condomínio', image: 'building.webp', alt: 'Fachada de uma edificação com arquitetura contemporânea, fotografia ilustrativa' },
-  empresa: { title: 'Proteção que faz parte da operação.', text: 'Projetos e sistemas de prevenção de incêndio que consideram a atividade do negócio, a estrutura do imóvel e a circulação de pessoas.', items: ['Comércios, escritórios e estabelecimentos', 'Instalação, manutenção e regularização'], label: 'Falar sobre minha empresa', value: 'Empresa ou comércio', image: 'office.webp', alt: 'Escritório com espaços de trabalho e iluminação natural, fotografia ilustrativa' },
-  industria: { title: 'Atenção às particularidades de cada risco.', text: 'Avaliação das necessidades da edificação industrial para orientar projetos, instalação e manutenção dos sistemas contra incêndio.', items: ['Estrutura e atividade avaliadas em conjunto', 'Soluções definidas a partir do contexto técnico'], label: 'Falar sobre minha indústria', value: 'Indústria', image: 'extintores.webp', alt: 'Conjunto de equipamentos de combate a incêndio apresentado no site institucional' }
+  condominio: { title: 'Mais cuidado com a vida em comum.', text: 'Orientação para síndicos e administradoras sobre os sistemas das áreas comuns, os projetos e as necessidades de manutenção.', items: ['Edificações residenciais e comerciais', 'Projetos, equipamentos e acompanhamento'], label: 'Falar sobre meu condomínio', value: 'Condomínio', image: 'architecture-1440.webp', srcset: 'architecture-800.webp 800w, architecture-1440.webp 1440w, architecture-2400.webp 2400w', alt: 'Edificações com arquitetura contemporânea, fotografia ilustrativa' },
+  empresa: { title: 'Proteção que faz parte da operação.', text: 'Projetos e sistemas de prevenção de incêndio que consideram a atividade do negócio, a estrutura do imóvel e a circulação de pessoas.', items: ['Comércios, escritórios e estabelecimentos', 'Instalação, manutenção e regularização'], label: 'Falar sobre minha empresa', value: 'Empresa ou comércio', image: 'workplace-1800.webp', srcset: 'workplace-900.webp 900w, workplace-1800.webp 1800w', alt: 'Escritório com espaços de trabalho e iluminação natural, fotografia ilustrativa' },
+  industria: { title: 'Atenção às particularidades de cada risco.', text: 'Avaliação das necessidades da edificação industrial para orientar projetos, instalação e manutenção dos sistemas contra incêndio.', items: ['Estrutura e atividade avaliadas em conjunto', 'Soluções definidas a partir do contexto técnico'], label: 'Falar sobre minha indústria', value: 'Indústria', image: 'safety-detail-1800.webp', srcset: 'safety-detail-900.webp 900w, safety-detail-1800.webp 1800w', alt: 'Equipamento de combate a incêndio e sinalização de segurança, fotografia ilustrativa' }
 };
 const tabs = [...document.querySelectorAll('[role=tab]')];
 const panel = document.querySelector('#environment-panel');
@@ -49,6 +49,7 @@ function selectEnvironment(tab) {
   button.textContent = choice.label;
   button.dataset.environment = choice.value;
   const image = document.querySelector('#environment-image');
+  image.srcset = choice.srcset.split(', ').map(part => 'assets/' + part).join(', ');
   image.src = 'assets/' + choice.image;
   image.alt = choice.alt;
 }
